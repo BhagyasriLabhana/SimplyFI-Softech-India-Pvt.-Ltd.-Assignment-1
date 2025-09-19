@@ -1,0 +1,17 @@
+/* Basic page styles to resemble the demo layout */
+body {
+  background-color: #f7f7f9;
+}
+
+.page-title {
+  font-weight: 600;
+}
+
+.user-card img {
+  width: 100px;
+  height: 100px;
+}
+
+.sk-spinner {
+  margin-top: 80px;
+}
